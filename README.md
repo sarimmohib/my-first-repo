@@ -8,4 +8,4 @@ My first GitHub lab repository
 **Roll Number:** 26P-0661  
 **Department:** Computer Science, FAST-NUCES Peshawar
 
-This repository was created for the GitHub Basics lab.
+I created this repository for the GitHub Basics lab.
